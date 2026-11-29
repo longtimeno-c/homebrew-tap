@@ -6,9 +6,9 @@
 class Driftwire < Formula
   desc "Send files to a computer nearby, or anywhere with a code, from a terminal"
   homepage "https://github.com/longtimeno-c/mediaviewer"
-  url "https://github.com/longtimeno-c/mediaviewer/releases/download/v0.1.48/driftwire-0.1.48-macos-universal.tar.gz"
-  version "0.1.48"
-  sha256 "54d3bad4e2c79366eeedfdb9a57e0a10567e441d72200ebf33aa92d7d27d58fe"
+  url "https://github.com/longtimeno-c/mediaviewer/releases/download/v0.1.49/driftwire-0.1.49-macos-universal.tar.gz"
+  version "0.1.49"
+  sha256 "72fd1bc99cd999babee8aa1ae4b788a2cab2b679be76dbd9894e38bcb20e93ef"
   license "GPL-3.0-or-later"
 
   depends_on macos: :sonoma
